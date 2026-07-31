@@ -9,8 +9,6 @@ import {
 } from "react-icons/bs";
 import ScrollAnimations from "./scroll-animations";
 
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-
 const technologyGroups = [
   {
     title: "Back-end",
@@ -111,7 +109,7 @@ const technologyGroups = [
 const featuredProjects = [
   {
     title: "Bloco de Notas Full Stack",
-    image: `${basePath}/images/bloco-de-notas.png`,
+    image: "/images/bloco-de-notas.png",
     alt: "Tela da aplicação Bloco de Notas Full Stack",
     description:
       "Aplicação para criar, editar, excluir, buscar e fixar notas. O front-end em React consome uma API REST construída com Java e Spring Boot, com persistência no PostgreSQL.",
@@ -127,7 +125,7 @@ const featuredProjects = [
   },
   {
     title: "EBAC Food",
-    image: `${basePath}/images/delivery.png`,
+    image: "/images/delivery.png",
     alt: "Tela da aplicação de delivery EBAC Food",
     description:
       "Aplicação web de delivery que simula o fluxo de compra, desde a escolha dos produtos até o checkout, com foco em componentização, responsividade e experiência do usuário.",
@@ -137,7 +135,7 @@ const featuredProjects = [
   },
   {
     title: "Dashboard de Vendas",
-    image: `${basePath}/images/dashboard-vendas.png`,
+    image: "/images/dashboard-vendas.png",
     alt: "Dashboard de vendas com indicadores de faturamento e lucro",
     description:
       "Projeto de análise de dados com fluxo de ETL: dados extraídos do Excel, tratados com Python e Pandas, armazenados no PostgreSQL e apresentados no Power BI.",
@@ -147,7 +145,7 @@ const featuredProjects = [
   },
   {
     title: "Eplay",
-    image: `${basePath}/images/play.png`,
+    image: "/images/play.png",
     alt: "Tela do projeto de e-commerce Eplay",
     description:
       "E-commerce de jogos desenvolvido com foco em uma interface moderna, organização de componentes e uma experiência de compra clara para o usuário.",
@@ -157,7 +155,7 @@ const featuredProjects = [
   },
   {
     title: "Clone Disney+",
-    image: `${basePath}/images/disney.png`,
+    image: "/images/disney.png",
     alt: "Tela do projeto Clone Disney Plus",
     description:
       "Reprodução responsiva da interface do Disney+, criada para praticar estruturação de páginas, estilização, interações e fidelidade visual.",
@@ -167,7 +165,7 @@ const featuredProjects = [
   },
   {
     title: "Sorteador Grunt",
-    image: `${basePath}/images/sorte.png`,
+    image: "/images/sorte.png",
     alt: "Tela da aplicação Sorteador Grunt",
     description:
       "Aplicação que realiza o sorteio de números, desenvolvida para praticar JavaScript e automação de tarefas de front-end com o Grunt.",
